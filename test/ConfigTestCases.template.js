@@ -261,7 +261,10 @@ const describeCases = config => {
 											: modules;
 										if (
 											allModules.some(
-												m => m.type !== "cached modules" && !m.cached
+												m =>
+													m.type !== "cached modules" &&
+													!m.cached &&
+													m.cacheable !== false
 											)
 										) {
 											return done(
@@ -271,6 +274,21 @@ const describeCases = config => {
 														modules: true,
 														modulesSpace: 100
 													})}`
+												)
+											);
+										}
+										if (
+											allModules.some(m => m.cached && m.cacheable === false)
+										) {
+											return done(
+												new Error(
+													`Some non-cacheable modules were cached:\n${stats.toString(
+														{
+															all: false,
+															modules: true,
+															modulesSpace: 100
+														}
+													)}`
 												)
 											);
 										}

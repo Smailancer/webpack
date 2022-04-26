@@ -759,7 +759,7 @@ asset 695-4dd37417c69a0af66bac.js 455 bytes [emitted] [immutable]
   sourceMap 695-4dd37417c69a0af66bac.js.map 342 bytes [emitted] [dev]
 runtime modules 6.6 KiB 9 modules
 orphan modules 19 bytes [orphan] 1 module
-built modules 500 bytes [built]
+cacheable modules 500 bytes
   modules by layer 234 bytes
     ./a/c/ ./a/cc/ eager ^\\\\.\\\\/.*$ namespace object 198 bytes [built] [code generated]
     ./a/c/a.js 18 bytes [optional] [built] [code generated]
@@ -775,7 +775,7 @@ asset 695-4dd37417c69a0af66bac.js 455 bytes [emitted] [immutable]
   sourceMap 695-4dd37417c69a0af66bac.js.map 342 bytes [emitted] [dev]
 runtime modules 6.6 KiB 9 modules
 orphan modules 19 bytes [orphan] 1 module
-built modules 500 bytes [built]
+cacheable modules 500 bytes
   modules by layer 234 bytes
     ./b/c/ ./b/cc/ eager ^\\\\.\\\\/.*$ namespace object 198 bytes [built] [code generated]
     ./b/c/a.js 18 bytes [optional] [built] [code generated]
@@ -789,7 +789,7 @@ asset main-488feb13e36da3e337fa.js 14.9 KiB [emitted] [immutable] (name: main)
 asset 695-828eb5c7418e1b8270bb.js 1.5 KiB [emitted] [immutable]
 runtime modules 6.6 KiB 9 modules
 orphan modules 19 bytes [orphan] 1 module
-built modules 500 bytes [built]
+cacheable modules 500 bytes
   modules by layer 234 bytes
     ./a/c/ ./a/cc/ eager ^\\\\.\\\\/.*$ namespace object 198 bytes [built] [code generated]
     ./a/c/a.js 18 bytes [optional] [built] [code generated]
@@ -803,7 +803,7 @@ asset main-488feb13e36da3e337fa.js 14.9 KiB [emitted] [immutable] (name: main)
 asset 695-828eb5c7418e1b8270bb.js 1.5 KiB [emitted] [immutable]
 runtime modules 6.6 KiB 9 modules
 orphan modules 19 bytes [orphan] 1 module
-built modules 500 bytes [built]
+cacheable modules 500 bytes
   modules by layer 234 bytes
     ./b/c/ ./b/cc/ eager ^\\\\.\\\\/.*$ namespace object 198 bytes [built] [code generated]
     ./b/c/a.js 18 bytes [optional] [built] [code generated]
@@ -817,7 +817,7 @@ asset main-c96ffcbdb3eefd9ed7c6.js 13.7 KiB [emitted] [immutable] (name: main)
 asset 695-ace208366ce0ce2556ef.js 1.01 KiB [emitted] [immutable]
 runtime modules 6.6 KiB 9 modules
 orphan modules 19 bytes [orphan] 1 module
-built modules 500 bytes [built]
+cacheable modules 500 bytes
   modules by layer 234 bytes
     ./a/c/ ./a/cc/ eager ^\\\\.\\\\/.*$ namespace object 198 bytes [built] [code generated]
     ./a/c/a.js 18 bytes [optional] [built] [code generated]
@@ -831,7 +831,7 @@ asset main-c96ffcbdb3eefd9ed7c6.js 13.7 KiB [emitted] [immutable] (name: main)
 asset 695-ace208366ce0ce2556ef.js 1.01 KiB [emitted] [immutable]
 runtime modules 6.6 KiB 9 modules
 orphan modules 19 bytes [orphan] 1 module
-built modules 500 bytes [built]
+cacheable modules 500 bytes
   modules by layer 234 bytes
     ./b/c/ ./b/cc/ eager ^\\\\.\\\\/.*$ namespace object 198 bytes [built] [code generated]
     ./b/c/a.js 18 bytes [optional] [built] [code generated]
@@ -1171,7 +1171,7 @@ asset 398.js 482 bytes [emitted]
 asset 544.js 482 bytes [emitted]
 asset 718.js 482 bytes [emitted]
 runtime modules 6.57 KiB 9 modules
-built modules 724 bytes [built]
+cacheable modules 724 bytes
   modules by path ./templates/*.js 114 bytes
     ./templates/bar.js 38 bytes [optional] [built] [code generated]
     ./templates/baz.js 38 bytes [optional] [built] [code generated]
@@ -1571,7 +1571,7 @@ exports[`StatsTestCases should print correct stats for module-federation-custom-
 asset custom-entry_bundle.js 414 bytes [emitted] (name: custom-entry)
 asset main_bundle.js 84 bytes [emitted] (name: main)
 runtime modules 6.58 KiB 9 modules
-built modules 82 bytes [built]
+cacheable modules 82 bytes
   ./index.js 1 bytes [built] [code generated]
   container entry 42 bytes [built] [code generated]
   ./entry.js 39 bytes [built] [code generated]
@@ -3166,7 +3166,7 @@ global:
 
 exports[`StatsTestCases should print correct stats for scope-hoisting-bailouts 1`] = `
 "runtime modules 6.83 KiB 10 modules
-built modules 615 bytes [built]
+cacheable modules 615 bytes
   code generated modules 530 bytes [code generated]
     ./index.js 150 bytes [built] [code generated]
       Statement (ExpressionStatement) with side effects in source code at 7:0-25
